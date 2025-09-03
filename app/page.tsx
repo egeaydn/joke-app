@@ -17,14 +17,13 @@ export default function Home() {
         <span className={title({ color: "violet" })}>beautiful&nbsp;</span>
         <br />
         <span className={title()}>
-          websites regardless of your design experience.
+          En komik şakalar, en eğlenceli anlar burada!
         </span>
         <div className={subtitle({ class: "mt-4" })}>
-          Beautiful, fast and modern React UI library.
+          Kategorini seç, şakaları getir ve gülmeye başla! 🎉
         </div>
       </div>
             <JokeFetcher />
-  <JokeFetcher />
 
   <div className="flex gap-3">
         <Link
